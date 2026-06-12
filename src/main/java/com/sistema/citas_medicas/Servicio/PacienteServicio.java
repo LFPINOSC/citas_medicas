@@ -129,7 +129,8 @@ public class PacienteServicio {
                 paciente.getGenero()
         );
 
-
+        actual.setLatitud(paciente.getLatitud());
+        actual.setLongitud(paciente.getLongitud());
 
         return pacienteRepositorio.save(actual);
 

@@ -28,6 +28,9 @@ public class SecurityConfig {
 
                         .requestMatchers(
                                 "/api/login/**",
+                                "/api/login",
+                                "/api/auth/registro-paciente",
+                                "/api/auth/verificar",
                                 "/swagger-ui/**",
                                 "/v3/api-docs/**"
                         ).permitAll()

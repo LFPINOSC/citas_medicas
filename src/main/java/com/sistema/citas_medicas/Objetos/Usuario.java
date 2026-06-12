@@ -17,13 +17,13 @@ public class Usuario {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @NotBlank(message = "El nombre de usuario es obligatorio")
-    @Size(min = 4, max = 50, message = "El usuario debe tener entre 4 y 50 caracteres")
+    @NotBlank(message = "El usuario es obligatorio")
+    @Size(min = 4, max = 50)
     @Column(nullable = false, unique = true)
     private String username;
 
     @NotBlank(message = "La contraseña es obligatoria")
-    @Size(min = 6, message = "La contraseña debe tener al menos 6 caracteres")
+    @Size(min = 6)
     @Column(nullable = false)
     private String password;
 
@@ -33,4 +33,7 @@ public class Usuario {
 
     @Column(nullable = false)
     private boolean activo = true;
+
+    @Column(unique = true)
+    private String tokenVerificacion;
 }
